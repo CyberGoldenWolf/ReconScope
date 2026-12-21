@@ -167,7 +167,7 @@ Only assess domains for which you have explicit authorization. Respect the terms
 
 ## License
 
-No license file is currently included. Unless and until a license is added, do not assume that the repository grants permission to redistribute or create derivative works. The repository owner should select and add an appropriate open-source license before inviting public contributions.
+ReconScope is licensed under the MIT License. See the LICENSE file for details.
 
 ## Contributions and feedback
 
