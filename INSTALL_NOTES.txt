@@ -1,0 +1,43 @@
+ReconScope installation and quick start
+
+1. Open PowerShell in the project folder (the folder containing app.py).
+2. Create a virtual environment:
+
+   py -m venv .venv
+
+3. Activate it:
+
+   .\.venv\Scripts\Activate.ps1
+
+4. Install dependencies:
+
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
+
+5. Start ReconScope:
+
+   python -m streamlit run app.py
+
+6. Enter a fully qualified domain name, validate the target, and confirm
+   that you own it or have permission to assess it.
+
+7. Select "Run All Security Tests and Generate Reports" for the consolidated
+   workflow. HTML and JSON downloads are provided when report generation
+   completes. Individual module workflows remain available.
+
+Testing:
+
+   python -m unittest discover -s tests -v
+
+Important:
+- Use only domains you own or are explicitly authorized to assess.
+- ReconScope performs passive public-information lookups; it does not exploit,
+  authenticate to, scan ports, or connect to discovered application services.
+- RDAP/WHOIS responses can contain personal contact information. Review and
+  redact reports before sharing them.
+- Shodan InternetDB provides previously indexed observations and is offered
+  for non-commercial use. Review current provider terms before commercial use.
+- Cert Spotter unauthenticated search usage is limited; frequent/production
+  use may require an API key and is subject to provider terms.
+- External providers can be unavailable. Review module statuses and warnings;
+  a partial report is not a complete assessment.
